@@ -28,7 +28,7 @@ if [[ "$TOP" -ne 1 ]]; then
   exit 1
 fi
 
-pkill -x antigravity || true
+pkill -x antigravity-app || true
 
 echo "Extracting to $DEST..."
 mkdir -p "$DEST"
